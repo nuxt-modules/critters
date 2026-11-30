@@ -54,7 +54,7 @@
     "@nuxtjs/critters": "workspace:*",
     "@vitest/coverage-v8": "5.1.2",
     "bumpp": "12.3.0",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "lint-staged": "17.6.3",
     "nuxt": "4.7.0",
     "pathe": "2.0.3",
